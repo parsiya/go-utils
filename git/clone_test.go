@@ -37,4 +37,11 @@ func TestClone(t *testing.T) {
 	if _, err := os.Stat(gitDir); os.IsNotExist(err) {
 		t.Error("Expected .git directory to exist inside the cloned repository after clone")
 	}
+
+	// Clean up: delete the cloned repository directory
+	defer func() {
+		if err := os.RemoveAll(repoDir); err != nil {
+			t.Logf("Warning: Failed to clean up repository directory %s: %v", repoDir, err)
+		}
+	}()
 }
