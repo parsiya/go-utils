@@ -1,0 +1,18 @@
+skeleton-key
+Copyright (c) 2025 Parsia Hakimian
+
+This software is licensed under the MIT License (see LICENSE file).
+
+This software contains code from the following third-party packages:
+
+================================================================================
+
+github.com/go-git/go-git/v6 v6.0.0-20250725064440-209d7ec3c0b2
+Copyright (c) 2016-2025 go-git contributors
+License: Apache License 2.0
+Repository: https://github.com/go-git/go-git
+
+================================================================================
+
+This file includes only direct dependencies. Transitive dependencies and
+Go standard/extended libraries are managed by their respective packages.

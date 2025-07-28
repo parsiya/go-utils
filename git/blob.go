@@ -10,19 +10,19 @@ type Blob struct {
 	*object.Blob
 	// SHA-1 hash of the blob.
 	Hash plumbing.Hash
-	// File path in the repository.
-	Path string
 	// Size of the blob content in bytes.
 	Size int64
 	// True if this blob is not referenced by any commit.
 	IsOrphaned bool
-	// Hash of the commit where this blob was found.
+	// File path in the repository (empty for orphaned blobs).
+	Path string
+	// Hash of the commit (empty for orphaned blobs).
 	CommitHash plumbing.Hash
-	// Message of the commit where this blob was found.
+	// Message of the commit (empty for orphaned blobs).
 	CommitMessage string
-	// Author of the commit where this blob was found.
+	// Author of the commit (empty for orphaned blobs).
 	Author object.Signature
-	// Committer of the commit where this blob was found.
+	// Committer of the commit (empty for orphaned blobs).
 	Committer object.Signature
 }
 
