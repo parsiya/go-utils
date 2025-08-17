@@ -1,5 +1,5 @@
-# skeleton-key
-A collection of personal useful libraries in Go.
+# Skeleton Key
+Personal Go utility libraries.
 
 ## git Manipulation
 Working with git repositories.
@@ -17,4 +17,3 @@ JSON utils. Copied from [BorrowedTime/shared/json.go][bt-json].
 
 ## slices
 Slice utilities for common operations like deduplication, chunking, and filtering.
-
