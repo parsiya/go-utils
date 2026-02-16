@@ -1,4 +1,4 @@
-# Skeleton Key
+# Go Utils
 Personal Go utility libraries.
 
 ## git Manipulation

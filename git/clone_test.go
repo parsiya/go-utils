@@ -11,7 +11,7 @@ func TestClone(t *testing.T) {
 	// Test cloning a public repository
 	url := "https://github.com/octocat/Hello-World.git"
 
-	workingDir := "/home/parsia/dev/skeleton-key/.test/"
+	workingDir := t.TempDir()
 	repo, err := Clone(url, workingDir)
 	if err != nil {
 		t.Fatalf("Failed to clone repository: %v", err)

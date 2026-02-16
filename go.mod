@@ -1,4 +1,4 @@
-module github.com/parsiya/skeleton-key
+module github.com/parsiya/go-utils
 
 go 1.23.0
 
